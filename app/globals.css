@@ -1,0 +1,189 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@theme inline {
+  --font-sans: var(--font-jakarta), 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  /* Nordestes Tintas design tokens */
+  --color-background: #f7f9fd;
+  --color-on-background: #191c1f;
+  --color-surface: #f7f9fd;
+  --color-surface-bright: #f7f9fd;
+  --color-surface-dim: #d8dade;
+  --color-surface-variant: #e0e2e6;
+  --color-surface-tint: #005db7;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f2f4f8;
+  --color-surface-container: #eceef2;
+  --color-surface-container-high: #e6e8ec;
+  --color-surface-container-highest: #e0e2e6;
+  --color-on-surface: #191c1f;
+  --color-on-surface-variant: #424752;
+  --color-inverse-surface: #2d3134;
+  --color-inverse-on-surface: #eff1f5;
+  --color-inverse-primary: #a9c7ff;
+  --color-outline: #727783;
+  --color-outline-variant: #c2c6d4;
+
+  --color-primary: #004d99;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1565c0;
+  --color-on-primary-container: #dae5ff;
+  --color-primary-fixed: #d6e3ff;
+  --color-primary-fixed-dim: #a9c7ff;
+  --color-on-primary-fixed: #001b3d;
+  --color-on-primary-fixed-variant: #00468c;
+
+  --color-secondary: #426088;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #b3d1ff;
+  --color-on-secondary-container: #3b5981;
+  --color-secondary-fixed: #d4e3ff;
+  --color-secondary-fixed-dim: #aac8f6;
+  --color-on-secondary-fixed: #001c39;
+  --color-on-secondary-fixed-variant: #29486f;
+
+  --color-tertiary: #005a3d;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #007551;
+  --color-on-tertiary-container: #88fbc6;
+  --color-tertiary-fixed: #85f8c4;
+  --color-tertiary-fixed-dim: #68dba9;
+  --color-on-tertiary-fixed: #002114;
+  --color-on-tertiary-fixed-variant: #005137;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  /* Technical tip callouts */
+  --color-tip: #fffbeb;
+  --color-tip-accent: #d97706;
+  --color-on-tip: #b45309;
+
+  /* WhatsApp CTA */
+  --color-whatsapp: #059669;
+  --color-whatsapp-hover: #047857;
+
+  /* Spacing */
+  --spacing-space-xs: 0.25rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-space-xl: 2.5rem;
+  --spacing-gutter-mobile: 0.75rem;
+  --spacing-gutter: 1rem;
+  --spacing-margin-mobile: 1rem;
+  --spacing-margin: 1.5rem;
+
+  /* Type scale */
+  --text-headline-xl: 32px;
+  --text-headline-xl--line-height: 40px;
+  --text-headline-xl--letter-spacing: -0.02em;
+  --text-headline-xl--font-weight: 700;
+  --text-headline-xl-mobile: 26px;
+  --text-headline-xl-mobile--line-height: 34px;
+  --text-headline-xl-mobile--letter-spacing: -0.02em;
+  --text-headline-xl-mobile--font-weight: 700;
+  --text-headline-lg: 24px;
+  --text-headline-lg--line-height: 32px;
+  --text-headline-lg--letter-spacing: -0.015em;
+  --text-headline-lg--font-weight: 700;
+  --text-headline-lg-mobile: 20px;
+  --text-headline-lg-mobile--line-height: 28px;
+  --text-headline-lg-mobile--letter-spacing: -0.01em;
+  --text-headline-lg-mobile--font-weight: 700;
+  --text-headline-md: 18px;
+  --text-headline-md--line-height: 26px;
+  --text-headline-md--letter-spacing: -0.01em;
+  --text-headline-md--font-weight: 600;
+  --text-metric-display: 28px;
+  --text-metric-display--line-height: 32px;
+  --text-metric-display--letter-spacing: -0.03em;
+  --text-metric-display--font-weight: 800;
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 24px;
+  --text-body-md: 14px;
+  --text-body-md--line-height: 20px;
+  --text-body-sm: 12px;
+  --text-body-sm--line-height: 16px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.01em;
+  --text-label-lg--font-weight: 600;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 0.02em;
+  --text-label-md--font-weight: 600;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 14px;
+  --text-label-sm--letter-spacing: 0.03em;
+  --text-label-sm--font-weight: 600;
+
+  --shadow-card: 0 4px 16px -2px rgba(18, 52, 90, 0.06);
+  --shadow-raised: 0 10px 24px -4px rgba(18, 52, 90, 0.1);
+  --shadow-nav: 0 -4px 20px -2px rgba(18, 52, 90, 0.08);
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    overscroll-behavior-y: none;
+  }
+  ::selection {
+    background: var(--color-secondary-container);
+    color: var(--color-on-secondary-container);
+  }
+  input[type='number']::-webkit-inner-spin-button,
+  input[type='number']::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+}
+
+@layer components {
+  .icon {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    width: 1em;
+    height: 1em;
+    overflow: hidden;
+    flex-shrink: 0;
+    -webkit-font-smoothing: antialiased;
+    font-feature-settings: 'liga';
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .icon-filled {
+    font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+}
+
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
