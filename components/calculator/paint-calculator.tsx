@@ -110,7 +110,7 @@ export function PaintCalculator() {
               <Icon name="sensor_door" className="text-[18px] text-secondary" />
               Descontar Vãos (Aberturas)
             </span>
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
               <Stepper label="Portas" hint="0.80 × 2.10m" value={doors} onChange={setDoors} />
               <Stepper label="Janelas" hint="1.20 × 1.00m" value={windows} onChange={setWindows} />
             </div>

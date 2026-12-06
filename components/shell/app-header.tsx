@@ -33,11 +33,11 @@ export function AppHeader() {
         <Link href="/" className="flex min-w-0 items-center gap-space-sm lg:hidden">
           <img src="/icons/logo-64.png" alt="Logo Nordestes Tintas e Acessórios" className="h-8 w-8 shrink-0 rounded-lg" />
           <div className="flex min-w-0 flex-col">
-            <div className="flex items-center gap-1">
-              <span className="truncate text-label-lg tracking-tight text-on-surface">Nordestes Tintas</span>
+            <span className="truncate text-label-lg tracking-tight text-on-surface">Nordestes Tintas</span>
+            <div className="flex min-w-0 items-center gap-1">
+              <span className="truncate text-body-sm text-on-surface-variant">{subtitleFor(pathname)}</span>
               <StatusBadge />
             </div>
-            <span className="truncate text-body-sm text-on-surface-variant">{subtitleFor(pathname)}</span>
           </div>
         </Link>
         <div className="hidden min-w-0 flex-col lg:flex">
